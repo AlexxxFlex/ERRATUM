@@ -1,0 +1,21 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": ["./*"],
+      "@ctx": ["./src/contexts/ctx"],
+      "@contexts/*": ["./src/contexts/*"],
+      "@splash": ["./src/components/splash"],
+      "@api*": ["./src/types/api"],
+      "@auth": ["./src/services/auth"],
+      "@toast": ["./src/components/toast"],
+      "@utils/*": ["./src/utils/*"],
+      "@styles/*": ["./src/styles/*"],
+      "@hooks/*": ["./src/hooks/*"],
+      "@services/*": ["./src/services/*"],
+      "@components/*": ["./src/components/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts"]
+}
